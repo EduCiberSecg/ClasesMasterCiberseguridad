@@ -24,3 +24,6 @@ script que instala un servidor SSH con una clave pública del atacante.
 
 ## Entorno
 VM Windows 11 («CISO», 10.10.10.30) y VM Kali Linux («edu-5022», 10.10.10.100) en red aislada y autorizada.
+
+
+##el scprit informe discord se debe añadir webhook para que ya funcione por LOPD no eh puesto mi webhook
